@@ -1,0 +1,9 @@
+Original transaction lines: 541,909
+Purchase invoices: 19,960
+Known purchasing customers: 4,338
+Gross positive purchase value: GBP 10,666,684.54
+Recorded cancellation value: GBP 896,812.49
+Signed eligible transaction value: GBP 9,769,872.05
+Average gross purchase invoice: GBP 534.40
+SQL and Pandas reconciled successfully.
+Saved SQLite database, processed CSV, eight SQL tables, metrics and eight charts.

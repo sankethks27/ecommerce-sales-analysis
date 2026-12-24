@@ -1,0 +1,14 @@
+test_class_count_sum (test_analysis.EcommerceTests.test_class_count_sum) ... ok
+test_classification_fixture (test_analysis.EcommerceTests.test_classification_fixture) ... ok
+test_invoice_denominator (test_analysis.EcommerceTests.test_invoice_denominator) ... ok
+test_missing_ids_not_imputed (test_analysis.EcommerceTests.test_missing_ids_not_imputed) ... ok
+test_original_rows_and_keys (test_analysis.EcommerceTests.test_original_rows_and_keys) ... ok
+test_purchase_eligibility (test_analysis.EcommerceTests.test_purchase_eligibility) ... ok
+test_report_artifacts (test_analysis.EcommerceTests.test_report_artifacts) ... ok
+test_source_checksum (test_analysis.EcommerceTests.test_source_checksum) ... ok
+test_sql_pandas_exact_money (test_analysis.EcommerceTests.test_sql_pandas_exact_money) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 20.081s
+
+OK

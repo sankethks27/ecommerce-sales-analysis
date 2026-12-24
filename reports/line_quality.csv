@@ -1,0 +1,4 @@
+line_class,lines,raw_signed_value_1e4,missing_customer_lines,missing_description_lines,exact_duplicate_after_first,raw_signed_value_gbp
+cancellation,9288,-8968124900,383,0,37,-896812.4900
+excluded_nonpositive_price_or_zero_qty,2517,-221241200,2477,1454,5,-22124.1200
+purchase,530104,106666845440,132220,0,5226,10666684.5440

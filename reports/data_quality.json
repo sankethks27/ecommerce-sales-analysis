@@ -1,0 +1,23 @@
+{
+  "source_shape": [
+    541909,
+    8
+  ],
+  "source_missing_by_column": {
+    "InvoiceNo": 0,
+    "StockCode": 0,
+    "Description": 1454,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "UnitPrice": 0,
+    "CustomerID": 135080,
+    "Country": 0
+  },
+  "exact_duplicate_after_first": 5268,
+  "nonpositive_unit_price_lines": 2517,
+  "zero_quantity_lines": 0,
+  "negative_quantity_lines": 10624,
+  "processed_rows": 541909,
+  "unique_line_ids": 541909,
+  "sql_pandas_reconciliation": "passed"
+}
