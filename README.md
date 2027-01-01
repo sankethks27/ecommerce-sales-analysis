@@ -1,5 +1,9 @@
 # Project 03 — E-commerce Sales Analysis
 
+## Steamlit Live Application
+
+https://sanketh-ecommerce-analysis.streamlit.app/
+
 **Phase 21 · Beginner · Python, SQL, SQLite, Pandas, EDA, visualization**
 
 ## Real-world problem
